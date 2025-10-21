@@ -1,0 +1,70 @@
+﻿<Window x:Class="lab10.AddEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:local="clr-namespace:lab10"
+        mc:Ignorable="d"
+        Title="AddOrder" Height="550" Width="850">
+    <Grid Margin="0">
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Top" HorizontalAlignment="Center">
+                
+                <StackPanel Orientation="Vertical" Margin="0,0,20,0" Width="200">
+
+                    <StackPanel Margin="0,5">
+                        <TextBlock FontWeight="SemiBold">Название курса</TextBlock>
+                        <TextBox Margin="5,3,0,0" Name="PName" Padding="5" Height="26"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,5">
+                        <TextBlock FontWeight="SemiBold">Описание</TextBlock>
+                        <TextBox AcceptsReturn="True"
+                                 VerticalScrollBarVisibility="Auto"
+                                 TextWrapping="Wrap"
+                                 TextChanged="AutoGrowBox_TextChanged"
+                                 Margin="5,3,0,0"
+                                 Name="PDesc"
+                                 Padding="5"
+                                 MinHeight="30"
+                                 FontSize="12"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,5">
+                        <TextBlock FontWeight="SemiBold">Стоимость</TextBlock>
+                        <TextBox Margin="5,3,0,0" Name="PPrice" Padding="5" Height="26"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,5">
+                        <TextBlock FontWeight="SemiBold">Скидка</TextBlock>
+                        <TextBox Margin="5,3,0,0" Name="PDiscount" Padding="5" Height="26"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,5">
+                        <TextBlock FontWeight="SemiBold">Длительность</TextBlock>
+                        <TextBox Margin="5,3,0,0" Name="PDur" Padding="5" Height="26"/>
+                    </StackPanel>
+
+                </StackPanel>
+                
+                <Border BorderBrush="#CCCCCC" BorderThickness="2" Width="150" Height="150"
+                        Background="White" VerticalAlignment="Top" Margin="0,5,0,0">
+                    <Image Name="PImage" Stretch="Uniform"/>
+                </Border>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+                <Button Height="32" Width="150" Margin="5"
+                        Click="AddButton"
+                        Background="#4CAF50" Foreground="White"
+                        FontWeight="SemiBold" BorderThickness="0"
+                        Cursor="Hand">Сохранить</Button>
+
+                <Button Height="32" Width="150" Margin="5"
+                        Click="LoadPhoto"
+                        Background="#2196F3" Foreground="White"
+                        FontWeight="SemiBold" BorderThickness="0"
+                        Cursor="Hand">Загрузить фото</Button>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

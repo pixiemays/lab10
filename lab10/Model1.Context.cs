@@ -28,6 +28,12 @@ namespace lab10
             return _context;
         }
 
+        public static void ResetContext()
+        {
+            _context?.Dispose();
+            _context = null;
+        }
+        
         protected override void OnModelCreating(DbModelBuilder modelBuilder)
         {
             throw new UnintentionalCodeFirstException();
